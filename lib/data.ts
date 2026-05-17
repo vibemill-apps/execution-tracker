@@ -102,3 +102,4 @@ export const categoryLabels: Record<Category, string> = {
   state: 'State Highlights'
 };
 // hmm
+// adjust
