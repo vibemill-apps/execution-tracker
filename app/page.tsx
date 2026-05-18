@@ -38,7 +38,7 @@ export default function Home() {
   };
 
   return (
-    <main className="min-h-screen bg-gray-51 py-8 px-4 sm:px-6 lg:px-8">
+    <main className="min-h-screen bg-gray-52 py-8 px-4 sm:px-6 lg:px-8">
       <div className="max-w-7xl mx-auto">
         <div className="mb-8">
           <h1 className="text-2xl font-bold text-gray-900">Executions Tracker</h1>
